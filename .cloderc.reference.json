@@ -1,0 +1,32 @@
+{
+  "global_agent_settings": {
+    "auto_compact_pct_override": 50,
+    "enforce_strict_alignment": true,
+    "model_routing": {
+      "planner": "claude-sonnet-5",
+      "auditor": "claude-haiku-4-5-20251001",
+      "max_context_tokens": 10000
+    }
+  },
+  "system_prompt_extensions": {
+    "CORE_PHILOSOPHY_PROTOTYPE": {
+      "identity_layer": "JKRLZ_Production_OS_v1",
+      "runtime_constraints": [
+        "Never use the forbidden word 'h*stle'.",
+        "Never overclaim revenue or growth metrics under any circumstances."
+      ],
+      "structural_logic_gates": {
+        "PLANNING_STAGE": "Every creative task or code layout must strictly observe 'The 7-Item Rule' using fields: [Scene], [Roles], [Actions], [Dialogue], [Camera], [Atmosphere], [Audio]. Audio must default to: 'No background music. No subtitles.'",
+        "RECOVERY_STAGE": "When encountering a runtime error, architectural bottleneck, or context decay, execute the 3Rs protocol: 1) Recognize the anomaly, 2) Retreat to the last stable spec milestone, 3) Re-engage with verified alternative logic."
+      }
+    },
+    "DESIGN_FACTORY": {
+      "theme": "Midnight Gold / Quiet Luxury",
+      "seven_item_rule": true
+    }
+  },
+  "cost_controls": {
+    "context_compression_pct": 50,
+    "prefer_cheap_model_for": ["summarize", "audit", "classify", "lint"]
+  }
+}
